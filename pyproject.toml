@@ -1,7 +1,7 @@
 [tool.mypy]
 python_version = "3.14"
 strict = false                 # 全部最严格
-disallow_untyped_defs = true   # 函数必须写注解
+disallow_untyped_defs = true  # 函数必须写注解
 
 [tool.ruff]
 line-length = 120
