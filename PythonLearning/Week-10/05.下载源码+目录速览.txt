@@ -1,0 +1,10 @@
+目录	         内容	                                            重要程度
+Include/	     公开头文件 .h，定义 PyObject、PyListObject 等	     ⭐⭐⭐
+Objects/	     内置类型实现：list/dict/tuple/str/int 都在这里	     ⭐⭐⭐⭐⭐
+Python/	         解释器核心：ceval.c（执行循环）、import.c	         ⭐⭐⭐⭐
+Modules/	     标准库 C 实现：os / itertools / _hashlib	        ⭐⭐⭐
+Lib/	         纯 Python 写的标准库：collections / functools	    ⭐⭐⭐⭐
+Parser/	         词法 + 语法分析	                                ⭐⭐
+Doc/	         文档源码	                                        ⭐
+
+"这节之后再学习"
